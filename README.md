@@ -1,6 +1,11 @@
 # Light Bars
 
-A GNOME Shell extension for Ubuntu.
+<img src="assets/icon.png" alt="" width="96" align="right">
+
+A GNOME Shell extension for Ubuntu, published on
+[extensions.gnome.org](https://extensions.gnome.org/extension/12244/light-bars/).
+
+![Light top bar and dock in the light appearance](assets/screenshot.png)
 
 > **Ubuntu only.** It is written for Yaru, the theme Ubuntu ships by default, and for the Ubuntu Dock. On another
 > distribution or another shell theme it has no effect worth having.
