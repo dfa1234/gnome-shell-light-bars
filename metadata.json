@@ -1,7 +1,8 @@
 {
   "uuid": "light-bars@dfa1234",
   "name": "Light Bars",
-  "description": "Light top bar and dock while the light appearance is active, and light or dark appearance following sunrise and sunset.",
+  "description": "Light top bar and dock in the light appearance, for Ubuntu only: it is written for Ubuntu's default Yaru theme and the Ubuntu Dock, and has no effect worth having on another theme.\n\nIt also changes a system setting: it switches the appearance to light at sunrise and to dark at sunset, together with the Yaru GTK and icon theme variants. A manual switch in Settings holds until the next sunrise or sunset.",
+  "url": "https://github.com/dfa1234/gnome-shell-light-bars",
   "shell-version": ["50"],
   "version": 2
 }

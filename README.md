@@ -1,6 +1,12 @@
 # Light Bars
 
-A GNOME Shell extension for Ubuntu's Yaru theme.
+A GNOME Shell extension for Ubuntu.
+
+> **Ubuntu only.** It is written for Yaru, the theme Ubuntu ships by default, and for the Ubuntu Dock. On another
+> distribution or another shell theme it has no effect worth having.
+>
+> **It changes a system setting.** Besides recolouring the bars, it switches the light or dark appearance of the whole
+> desktop at sunrise and at sunset.
 
 - **Light bars**: Yaru keeps the top bar and the Ubuntu Dock dark even in the light appearance. Light Bars makes both
   light while the light appearance is active, with dark text, status icons, Ubuntu logo and running indicators. In the
@@ -49,3 +55,7 @@ panel does.
 - Tray icons that applications draw themselves are images: the extension cannot recolour them.
 - The colours are tuned for Yaru; other shell themes are not handled.
 - Disable it at once with `gnome-extensions disable light-bars@dfa1234`.
+
+## License
+
+[MIT](LICENSE)
