@@ -1,0 +1,74 @@
+/* Light top bar and dock. Yaru forces both dark with !important, hence the
+   !important here. Everything is scoped to .light-bars (see extension.js). */
+
+/* ---- Top bar ---- */
+.light-bars #panel,
+.light-bars #panel:overview {
+  background-color: #f6f6f6 !important;
+  box-shadow: inset 0 -1px 0 0 rgba(34, 34, 34, 0.12) !important; }
+
+.light-bars #panel .panel-button,
+.light-bars #panel .panel-button.clock-display {
+  color: #222222 !important; }
+
+.light-bars #panel .panel-button:focus,
+.light-bars #panel .panel-button:hover,
+.light-bars #panel .panel-button.clock-display:focus .clock,
+.light-bars #panel .panel-button.clock-display:hover .clock {
+  box-shadow: inset 0 0 0 100px rgba(34, 34, 34, 0.1) !important; }
+
+.light-bars #panel .panel-button:active,
+.light-bars #panel .panel-button:checked,
+.light-bars #panel .panel-button.clock-display:active .clock,
+.light-bars #panel .panel-button.clock-display:checked .clock {
+  box-shadow: inset 0 0 0 100px rgba(34, 34, 34, 0.18) !important; }
+
+/* The clock button itself never gets a background, only its inner label. */
+.light-bars #panel .panel-button.clock-display,
+.light-bars #panel .panel-button.clock-display:hover,
+.light-bars #panel .panel-button.clock-display:focus,
+.light-bars #panel .panel-button.clock-display:active,
+.light-bars #panel .panel-button.clock-display:checked {
+  box-shadow: none !important; }
+
+.light-bars #panel .system-status-icon,
+.light-bars #panel .panel-button StIcon {
+  color: #222222 !important; }
+
+.light-bars #panel .panel-button#panelActivities .workspace-dot {
+  background-color: #222222 !important; }
+
+/* Recording and screen sharing keep their white-on-colour look. */
+.light-bars #panel .panel-button.screen-recording-indicator,
+.light-bars #panel .panel-button.screen-sharing-indicator,
+.light-bars #panel .panel-button.screen-recording-indicator StIcon,
+.light-bars #panel .panel-button.screen-sharing-indicator StIcon {
+  color: white !important; }
+.light-bars #panel .panel-button.screen-recording-indicator {
+  box-shadow: inset 0 0 0 100px #c7162b !important; }
+.light-bars #panel .panel-button.screen-sharing-indicator {
+  box-shadow: inset 0 0 0 100px #da4816 !important; }
+
+/* ---- Dock ---- */
+.light-bars #dashtodockContainer #dash .dash-background {
+  background-color: #f6f6f6 !important; }
+
+.light-bars #dashtodockContainer #dash .dash-separator {
+  background-color: rgba(34, 34, 34, 0.2) !important; }
+
+/* Ubuntu logo button and any symbolic icon. */
+.light-bars #dashtodockContainer #dash .dash-item-container .show-apps .overview-icon,
+.light-bars #dashtodockContainer #dash .dash-item-container .overview-tile .overview-icon {
+  color: #222222 !important; }
+
+.light-bars #dashtodockContainer #dash .dash-item-container .show-apps:hover .overview-icon,
+.light-bars #dashtodockContainer #dash .dash-item-container .show-apps:checked .overview-icon,
+.light-bars #dashtodockContainer #dash .dash-item-container .overview-tile:hover .overview-icon,
+.light-bars #dashtodockContainer #dash .dash-item-container .overview-tile.focused .overview-icon,
+.light-bars #dashtodockContainer #dash .dash-item-container .app-well-app.focused .overview-icon {
+  background-color: rgba(34, 34, 34, 0.12) !important; }
+
+/* The dock draws its running indicators with this node's background colour. */
+.light-bars #dashtodockContainer #dash .app-grid-running-dot,
+.light-bars #dashtodockContainer #dash .app-well-app-running-dot {
+  background-color: #222222 !important; }

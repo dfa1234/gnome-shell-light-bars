@@ -1,0 +1,7 @@
+{
+  "uuid": "light-bars@dfa1234",
+  "name": "Light Bars",
+  "description": "Light top bar and dock while the light appearance is active, and light or dark appearance following sunrise and sunset.",
+  "shell-version": ["50"],
+  "version": 2
+}
