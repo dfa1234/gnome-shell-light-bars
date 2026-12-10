@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="screen"><rect x="16" y="16" width="224" height="224" rx="40"/></clipPath>
+    <clipPath id="day"><rect x="0" y="0" width="128" height="256"/></clipPath>
+    <clipPath id="night"><rect x="128" y="0" width="128" height="256"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <!-- desktop -->
+    <rect x="16" y="16" width="224" height="224" fill="#6b294d"/>
+    <!-- top bar: light half, dark half -->
+    <rect x="16" y="16" width="112" height="36" fill="#f6f6f6"/>
+    <rect x="128" y="16" width="112" height="36" fill="#131313"/>
+    <rect x="34" y="30" width="34" height="8" rx="4" fill="#222222"/>
+    <circle cx="196" cy="34" r="4" fill="#f2f2f2"/>
+    <circle cx="212" cy="34" r="4" fill="#f2f2f2"/>
+  </g>
+  <!-- dock: light half, dark half -->
+  <g clip-path="url(#day)"><rect x="48" y="184" width="160" height="40" rx="20" fill="#f6f6f6"/></g>
+  <g clip-path="url(#night)"><rect x="48" y="184" width="160" height="40" rx="20" fill="#373737"/></g>
+  <rect x="66" y="194" width="20" height="20" rx="6" fill="#e95420"/>
+  <rect x="96" y="194" width="20" height="20" rx="6" fill="#3584e4"/>
+  <rect x="140" y="194" width="20" height="20" rx="6" fill="#33d17a"/>
+  <rect x="170" y="194" width="20" height="20" rx="6" fill="#f5c211"/>
+  <!-- sun (left) and moon (right) -->
+  <g clip-path="url(#day)">
+    <g stroke="#f5c211" stroke-width="8" stroke-linecap="round">
+      <line x1="128" y1="70" x2="128" y2="62"/>
+      <line x1="97" y1="83" x2="91" y2="77"/>
+      <line x1="84" y1="116" x2="76" y2="116"/>
+      <line x1="97" y1="149" x2="91" y2="155"/>
+      <line x1="128" y1="162" x2="128" y2="170"/>
+    </g>
+    <circle cx="128" cy="116" r="32" fill="#f5c211"/>
+  </g>
+  <g clip-path="url(#night)">
+    <circle cx="128" cy="116" r="32" fill="#f6f6f6"/>
+    <circle cx="150" cy="104" r="7" fill="#6b294d" opacity="0.35"/>
+    <circle cx="140" cy="130" r="5" fill="#6b294d" opacity="0.35"/>
+  </g>
+</svg>
